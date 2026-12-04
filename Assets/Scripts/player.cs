@@ -12,8 +12,9 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
+        float speed = 5.0f; //1秒間に3D空間を1移動する
         var inputValue = _inputMove.ReadValue<Vector2>();
-        var direction = new Vector3(0, 0, inputValue.x).normalized * 0.03f;
+        var direction = new Vector3(0, 0, inputValue.x).normalized * speed * Time.deltaTime;
         this.transform.Translate(direction, Space.World);
     }
     void OnCollisionEnter(Collision collision)
