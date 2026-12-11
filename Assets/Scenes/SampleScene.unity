@@ -131,7 +131,7 @@ GameObject:
   - component: {fileID: 191273672}
   - component: {fileID: 191273671}
   - component: {fileID: 191273670}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wallup
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -243,7 +243,7 @@ GameObject:
   - component: {fileID: 234794370}
   - component: {fileID: 234794369}
   - component: {fileID: 234794368}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -698,10 +698,8 @@ GameObject:
   - component: {fileID: 571031190}
   - component: {fileID: 571031189}
   - component: {fileID: 571031188}
-  - component: {fileID: 571031193}
-  - component: {fileID: 571031192}
   - component: {fileID: 571031194}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -801,30 +799,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!114 &571031192
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 571031187}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a9d758a497c666148a0f0dc946732a84, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &571031193
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 571031187}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a9d758a497c666148a0f0dc946732a84, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
 --- !u!114 &571031194
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -837,6 +811,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a9d758a497c666148a0f0dc946732a84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+  resetUI: {fileID: 6984057102713259663, guid: 7833a2c0c30eed541b9988b8672f66c7, type: 3}
 --- !u!1 &748856314
 GameObject:
   m_ObjectHideFlags: 0
@@ -849,7 +824,7 @@ GameObject:
   - component: {fileID: 748856318}
   - component: {fileID: 748856317}
   - component: {fileID: 748856316}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Walldown
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1250,7 +1225,7 @@ GameObject:
   - component: {fileID: 1357124906}
   - component: {fileID: 1357124905}
   - component: {fileID: 1357124904}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1362,7 +1337,7 @@ GameObject:
   - component: {fileID: 1513674209}
   - component: {fileID: 1513674208}
   - component: {fileID: 1513674207}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wallright
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1471,7 +1446,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1610548122}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1524,13 +1499,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1648773282}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.71028584, z: -0, w: 0.70391345}
-  m_LocalPosition: {x: 3.26, y: 11.44, z: 0.51}
+  m_LocalRotation: {x: -0, y: 0.6857329, z: -0, w: 0.7278533}
+  m_LocalPosition: {x: 2.98, y: 11.44, z: 0.6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 90.516, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 86.587, z: 0}
 --- !u!114 &1648773284
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1557,7 +1532,7 @@ GameObject:
   - component: {fileID: 1907505638}
   - component: {fileID: 1907505637}
   - component: {fileID: 1907505641}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Ball
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1696,7 +1671,7 @@ GameObject:
   - component: {fileID: 1934251770}
   - component: {fileID: 1934251769}
   - component: {fileID: 1934251768}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wallleft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
