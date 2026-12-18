@@ -5,6 +5,7 @@ using UnityEngine;
 
 public class Block : MonoBehaviour
 {
+    public GameObject explosion;
 
     // Use this for initialization
     void Start()
@@ -30,6 +31,7 @@ public class Block : MonoBehaviour
         score += 100;
         textui.GetComponent<TextMeshProUGUI>().text = score.ToString();
 
+        Instantiate(explosion, this.transform.position, Quaternion.identity);
         Destroy(this.gameObject);
     }
 }
